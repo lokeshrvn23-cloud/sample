@@ -33,6 +33,10 @@ export default function Sidebar() {
           <LogOut size={20} />
           Logout
         </button>
+        
+        <div style={{ marginTop: '2rem', textAlign: 'center', fontSize: '0.75rem', color: 'var(--text-muted)' }}>
+          &copy; {new Date().getFullYear()} 24071a05j7
+        </div>
       </nav>
     </aside>
   );
